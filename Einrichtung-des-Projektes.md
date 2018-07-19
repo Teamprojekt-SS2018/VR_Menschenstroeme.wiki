@@ -33,6 +33,29 @@ Aus dieser Datei erstellt das Projekt die darzustellende Karte
 Diese Datei stellt die Bewegungsdaten auf der Karte zur Verfügung. Auch hier gilt: Nicht von Hand erstellen sondern sich von Frau Dr. Axthelm generieren und zur Verfügung stellen lassen.
 Hier wird für alle Personen pro Zeitschritt die Aktuelle Position, die Geschwindgkeit und die Dichte an dieser Position angegeben. Aus dieser Datei erstellt das Projekt die Bewegungsdaten und bewegt die "Blobs" entsprechend.
 
+# Erster Start
+Beim ersten Start des Projektes über Unity müsste der Bildschirm ungefähr so aussehen:
+
+Nun gibt es zwei Möglichkeiten: 
+- Die Raum Ansicht
+- Die Tischansicht
+
+## Die Kartenansicht
+Um die Kartenansicht zu starten muss in den Einstellungen die Karten Config Datei ausgewählt werden. Über diese Config Datei werden alle weiteren Einstellungen getätigt und gefunden.
+## Die Tischansicht
+Um die Tischansicht zu Starten muss in den Einstellungen die Karten Config ausgewählt werden. Über diese Config Datei werden alle weiteren Einstellungen getätigt und gefunden.
+In der Tischansicht kann die aktuell geladene Karte mit Designobjekten versehen werden und ebenso geladen werden. 
+Diese Szene besteht aus einem Tisch auf dem die Karte projeziert und angezeigt wird, einem Regal und zwei Knöpfen. zum Speichern und Laden des Designs.  
+Im Regal werden die Verschiedenen vorgefertigten Gebäuden angezeigt und diese können mithilfe der darunter angelegten Knöpfe durchgeschaltet werden.
+### Designen einer Karte
+Um ein Gebäude auf der Karte zu Platzieren muss das ausgewählte Gebäude mit dem Controller genommen werden (zum Greifen den Hintern Knopf drücken), der "Halten" Knopf auf  muss dabei gedrückt bleiben. Mit dem zweiten Controller kann das Gebäude (ebenfalls mit dem hinteren Knopf) auf die gewünschte Größe Skaliert werden. Um das Gebäude nun auf der Karte zu platzieren muss der Halten Knopf losgelassen werden, sobald das Gebäude an der richtigen Position steht.
+### Speichern der Designten Karte
+Um die Karte mit den Platzierten Gebäuden zu Speichern, muss einfach die Speichern Schaltfläche gedrückt werden.
+### Laden einer Desingten Karte
+Um eine Designte Karte zu Laden muss diese wie oben beschrieben benannt werden und die Laden Schaltfläche gedrückt werden.
+ 
+
+
 
 
 
