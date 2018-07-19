@@ -36,7 +36,7 @@ Hier wird für alle Personen pro Zeitschritt die Aktuelle Position, die Geschwin
 # Erster Start
 Beim ersten Start des Projektes über Unity müsste der Bildschirm ungefähr so aussehen:
 
-Sollte nun keine Szene ausgewählt sein, oder der Bildschirm anders aussehen, muss unten Links die Szene "TODO: NAME DER SZENE" ausgewählt werden. 
+Sollte nun keine Szene ausgewählt sein, oder der Bildschirm anders aussehen, muss im Assets Bereich die Szene "TODO: NAME DER SZENE" ausgewählt werden. 
 ## TODO: Name der Szene
 Um die Kartenansicht starten zu können muss in den Einstellungen die Karten Config Datei ausgewählt werden. Über diese Config Datei werden alle weiteren Einstellungen getätigt und gefunden.
 ## Die Tischansicht
@@ -68,6 +68,7 @@ Ist die Karte fertig aufgebaut und gespeichert, kann die Simulation gestartet we
 # Simulation
 Ist die Simulation gestartet wird der User in die Karte teleportiert. Auch hier kann er sich zu Fuß oder per Teleportation fortbewegen.  
 Um sich besser umsehen zu können, kann der User die Seiten Tasten auf dem Controller drücken, um so die Kamera, und damit die eigene Größe anzuheben.
+Die Simulation beendet sich nicht. Das Ende ist daran erkennbar, dass sich die Männchen nicht mehr bewegen.
 
 
 # Begriffserklärung
