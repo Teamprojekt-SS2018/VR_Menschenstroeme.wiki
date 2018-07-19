@@ -44,13 +44,32 @@ Um die Tischansicht zu Starten muss in den Einstellungen die Karten Config ausge
 In der Tischansicht kann die aktuell geladene Karte mit Designobjekten versehen werden und ebenso geladen werden. 
 Diese Szene besteht aus einem Tisch auf dem die Karte projeziert und angezeigt wird, einem Regal und zwei Knöpfen. zum Speichern und Laden des Designs.  
 Im Regal werden die Verschiedenen vorgefertigten Gebäuden angezeigt und diese können mithilfe der darunter angelegten Knöpfe durchgeschaltet werden.
-### Designen einer Karte
+
+## Nach der Einrichtung
+Um nun das Projekt zu starten muss im Unity Editor die "Play" Taste betätigt werden. Das Projekt muss je nach dem welche Daten und wie Viele Personen geladen werden sollen eine Weile Laden. Daher bitte Geduld haben und nichts übereilig abbrechen.
+
+# Der Start
+Nach dem Betätigen der Play Taste und dem fertigstellen des Ladens findet sich die Person mit der VR Brille in einem Raum wieder. In diesem Raum befindet sich wie oben beschrieben nun ein Tisch mit der Karte und ein Regal. Fortbewegen kann sich der Spieler zu Fuß, sofern es der Raum erlaubt oder Per Teleport.
+
+## Teleportieren im Raum
+## Erstellen einer Karte
 Um ein Gebäude auf der Karte zu Platzieren muss das ausgewählte Gebäude mit dem Controller genommen werden (zum Greifen den Hintern Knopf drücken), der "Halten" Knopf auf  muss dabei gedrückt bleiben. Mit dem zweiten Controller kann das Gebäude (ebenfalls mit dem hinteren Knopf) auf die gewünschte Größe Skaliert werden. Um das Gebäude nun auf der Karte zu platzieren muss der Halten Knopf losgelassen werden, sobald das Gebäude an der richtigen Position steht.
-### Speichern der Designten Karte
-Um die Karte mit den Platzierten Gebäuden zu Speichern, muss einfach die Speichern Schaltfläche gedrückt werden.
-### Laden einer Desingten Karte
-Um eine Designte Karte zu Laden muss diese wie oben beschrieben benannt werden und die Laden Schaltfläche gedrückt werden.
- 
+### Speichern der Erstellten Karte
+Um die Karte mit den Platzierten Gebäuden zu Speichern, muss einfach die Speichern Schaltfläche gedrückt werden (hineingreifen und "Halten/Auswählen" drücken).
+### Laden einer Erstellten Karte
+Um eine Erstellte Karte zu Laden muss diese wie oben beschrieben benannt werden und die Laden Schaltfläche gedrückt werden (hineingreifen und "Halten/Auswählen" drücken).
+## Starten der Simulation
+Ist die Karte fertig aufgebaut und gespeichert, kann die Simulation gestartet werden. Hierzu muss auf dem Controller die "TODO: Taste benennen" gedrückt werden.
+
+# Simulation
+Ist die Simulation gestartet wird der User in die Karte teleportiert. Auch hier kann er sich zu Fuß oder per Teleportation fortbewegen.
+
+
+# Begriffserklärung
+- Unity Editor - Oberfläche von Unity, in der die Einstellungen gesetzt werden.
+- User : Person mit VR Brille.
+- Editor : Person vor dem Computer, welche den Unity Editor bedient.
+- Controller : HTC VIVE - Controller, welcher jeweils eine Hand repräsentiert 
 
 
 
