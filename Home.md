@@ -1,2 +1,2 @@
-[Einrichtung](Einrichtung-des-Projekts)   
+[Einrichtung](Einrichtung-des-Projektes)   
 [Code Dokumentation](Code-Dokumentation)
