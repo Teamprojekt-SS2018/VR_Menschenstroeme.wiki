@@ -36,12 +36,9 @@ Hier wird für alle Personen pro Zeitschritt die Aktuelle Position, die Geschwin
 # Erster Start
 Beim ersten Start des Projektes über Unity müsste der Bildschirm ungefähr so aussehen:
 
-Nun gibt es zwei Möglichkeiten: 
-- Die Raum Ansicht
-- Die Tischansicht
-
-## Die Kartenansicht
-Um die Kartenansicht zu starten muss in den Einstellungen die Karten Config Datei ausgewählt werden. Über diese Config Datei werden alle weiteren Einstellungen getätigt und gefunden.
+Sollte nun keine Szene ausgewählt sein, oder der Bildschirm anders aussehen, muss unten Links die Szene "TODO: NAME DER SZENE" ausgewählt werden. 
+## TODO: Name der Szene
+Um die Kartenansicht starten zu können muss in den Einstellungen die Karten Config Datei ausgewählt werden. Über diese Config Datei werden alle weiteren Einstellungen getätigt und gefunden.
 ## Die Tischansicht
 Um die Tischansicht zu Starten muss in den Einstellungen die Karten Config ausgewählt werden. Über diese Config Datei werden alle weiteren Einstellungen getätigt und gefunden.
 In der Tischansicht kann die aktuell geladene Karte mit Designobjekten versehen werden und ebenso geladen werden. 
