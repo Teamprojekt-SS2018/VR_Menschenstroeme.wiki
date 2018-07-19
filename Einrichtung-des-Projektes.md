@@ -52,6 +52,10 @@ Um nun das Projekt zu starten muss im Unity Editor die "Play" Taste betätigt we
 Nach dem Betätigen der Play Taste und dem fertigstellen des Ladens findet sich die Person mit der VR Brille in einem Raum wieder. In diesem Raum befindet sich wie oben beschrieben nun ein Tisch mit der Karte und ein Regal. Fortbewegen kann sich der Spieler zu Fuß, sofern es der Raum erlaubt oder Per Teleport.
 
 ## Teleportieren im Raum
+Um sich durch den VR Raum zu teleportieren, muss auf dem Controller das Trackpad gedrückt und gehalten werden und auf die gewünschte neue Position gezeigt werden.  
+Es erscheint ein Gestrichtelter Bogen von der Hand aus zum Bogen. Ein Kreis am Boden zeigt die neue Position an.  
+Sind diese Marker Grün kann sich teleportiert werden. Dazu einfach das TrackPad loslassen.  
+Sind die Marker jedoch Rot, kann sich nicht an diese Position teleportiert werden. Es muss eine neue Position ausgewählt werden.
 ## Erstellen einer Karte
 Um ein Gebäude auf der Karte zu Platzieren muss das ausgewählte Gebäude mit dem Controller genommen werden (zum Greifen den Hintern Knopf drücken), der "Halten" Knopf auf  muss dabei gedrückt bleiben. Mit dem zweiten Controller kann das Gebäude (ebenfalls mit dem hinteren Knopf) auf die gewünschte Größe Skaliert werden. Um das Gebäude nun auf der Karte zu platzieren muss der Halten Knopf losgelassen werden, sobald das Gebäude an der richtigen Position steht.
 ### Speichern der Erstellten Karte
@@ -62,7 +66,8 @@ Um eine Erstellte Karte zu Laden muss diese wie oben beschrieben benannt werden 
 Ist die Karte fertig aufgebaut und gespeichert, kann die Simulation gestartet werden. Hierzu muss auf dem Controller die "TODO: Taste benennen" gedrückt werden.
 
 # Simulation
-Ist die Simulation gestartet wird der User in die Karte teleportiert. Auch hier kann er sich zu Fuß oder per Teleportation fortbewegen.
+Ist die Simulation gestartet wird der User in die Karte teleportiert. Auch hier kann er sich zu Fuß oder per Teleportation fortbewegen.  
+Um sich besser umsehen zu können, kann der User die Seiten Tasten auf dem Controller drücken, um so die Kamera, und damit die eigene Größe anzuheben.
 
 
 # Begriffserklärung
