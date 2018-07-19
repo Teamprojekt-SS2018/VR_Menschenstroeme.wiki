@@ -1,6 +1,29 @@
+# Erster Download des Projekts
 Um das Projekt einzurichten muss dieses GitHub Repository gecloned werden und in der aktuellesten Unity Version [2018.1.8] geöffnet werden.
 
 Das Projekt ist ausführbar sobald es in Unity geöffnet ist.
+
+# Eigene Dateien und Designs
+Alle eigenen Dateien und Designs müssen, damit sie vom Programm erkannt werden, im Ordner VRMenschenstroeme\Assets\04_Design liegen.
+
+# Karten und Aufbau der Karten
+In diesem Projekt liegt mindestens eine Karte bei. 
+Um eine eigene Karte zu laden muss eine "Config.Dat" und eine "Karte.am_fmt" vorhanden sein. Diese Karten werden normalerweise zur Verfügung gestellt und sollten nicht von Hand erstellt werden!
+Welche Karte verwendet wird, ist in Unity einzustellen.
+
+## Config.Dat
+Die Config Datei beschreibt die Eintellungen der Karte. Das Format dieser Config Datei ist fest vorgegeben, daher ist es empfohlen diese Dateien nicht von Hand zu erstellen, sondern diese sich von Frau Dr. Axthelm generieren und zur Verfügung stellen zu lassen.  
+In dieser Config datei wird die Charakteristische Länge der Karte und damit die Größe der Simulation eingestellt.
+Ebenso wird hier die charakteristische Zeit in Sekunden und die Maximale Dichte von Personen pro Quadratmeter Festgelegt.  
+In dieser Datei sind außerdem die Anfangsbedingungen, also die Anzahl der Personen zu Beginn und die Maximale Laufzeit festgelegt. Diese spielen für dieses Projekt keine Rolle, werden aber für die Generierung der Bewegungsdaten benötigt.
+Wichtig in dieser Datei sind die Ein- bzw. Ausgänge, welche jeweils mit 2 Koordinaten festgelegt sind. Die Trackingpoints und Messstationen, welche auch noch in der Datei zu finden sind, spielen für dieses Projekt keine Rolle.
+
+## Karte.am_fmt
+Diese Datei stellt die Triangulation der Karte zur Verfügung. Auch hier gilt: Nicht von Hand erstellen sondern sich von Frau Dr. Axthelm generieren und zur Verfügung stellen lassen.
+In der Ersten Zeile ist die Anzahl an Punkten und die Anzahl an Dreiecken festgelegt.
+Aus dieser Datei erstellt das Projekt die darzustellende Karte
+
+
 
 
 
