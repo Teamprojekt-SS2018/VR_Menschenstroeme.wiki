@@ -11,6 +11,12 @@ In diesem Projekt liegt mindestens eine Karte bei.
 Um eine eigene Karte zu laden muss eine "Config.Dat" und eine "Karte.am_fmt" vorhanden sein. Diese Karten werden normalerweise zur Verfügung gestellt und sollten nicht von Hand erstellt werden!
 Welche Karte verwendet wird, ist in Unity einzustellen.
 
+Alle Namen und Dateien können in Unity eingestellt werden sodass die Benennung keine Rolle spielt.
+Es wird empohlen: z.B. für P-Gebäude
+Config_P-Gebäude.dat   
+P-Gebäude.am_fmt
+VRData_P-Gebäude.dat
+
 ## Config.Dat
 Die Config Datei beschreibt die Eintellungen der Karte. Das Format dieser Config Datei ist fest vorgegeben, daher ist es empfohlen diese Dateien nicht von Hand zu erstellen, sondern diese sich von Frau Dr. Axthelm generieren und zur Verfügung stellen zu lassen.  
 In dieser Config datei wird die Charakteristische Länge der Karte und damit die Größe der Simulation eingestellt.
