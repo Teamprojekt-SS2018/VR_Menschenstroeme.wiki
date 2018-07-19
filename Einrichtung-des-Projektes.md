@@ -23,6 +23,10 @@ Diese Datei stellt die Triangulation der Karte zur Verfügung. Auch hier gilt: N
 In der Ersten Zeile ist die Anzahl an Punkten und die Anzahl an Dreiecken festgelegt.
 Aus dieser Datei erstellt das Projekt die darzustellende Karte
 
+## VRData.dat
+Diese Datei stellt die Bewegungsdaten auf der Karte zur Verfügung. Auch hier gilt: Nicht von Hand erstellen sondern sich von Frau Dr. Axthelm generieren und zur Verfügung stellen lassen.
+Hier wird für alle Personen pro Zeitschritt die Aktuelle Position, die Geschwindgkeit und die Dichte an dieser Position angegeben. Aus dieser Datei erstellt das Projekt die Bewegungsdaten und bewegt die "Blobs" entsprechend.
+
 
 
 
