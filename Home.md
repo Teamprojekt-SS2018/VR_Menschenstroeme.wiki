@@ -1,2 +1,2 @@
 Einrichtung   
-[Code Dokumentation](Code Dokumentation)
+[Code Dokumentation](Code-Dokumentation)
