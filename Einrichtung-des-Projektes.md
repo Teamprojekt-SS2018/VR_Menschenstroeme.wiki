@@ -4,7 +4,7 @@ Um das Projekt einzurichten muss dieses GitHub Repository gecloned werden und in
 Das Projekt ist ausführbar sobald es in Unity geöffnet ist.
 
 # Eigene Dateien und Designs
-Alle eigenen Dateien und Designs müssen, damit sie vom Programm erkannt werden, im Ordner VRMenschenstroeme\Assets\04_Design liegen.
+Alle eigenen Dateien und Designs müssen, damit sie vom Programm erkannt werden, im Ordner VRMenschenstroeme\Assets\Resources<\0_SimulationObjects liegen und dürfen keine Kamera Komponente enthalten.
 
 # Karten und Aufbau der Karten
 In diesem Projekt liegt mindestens eine Karte bei. 
