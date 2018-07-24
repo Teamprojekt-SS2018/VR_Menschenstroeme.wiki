@@ -9,7 +9,7 @@ Wenn zu dem Standard Gitter auch ein Teleport Gitter erstellt werden soll (Einst
 ### createFloorMesh()
 Hier wird das Gitter generiert in dem eine Leere *Mesh* Struktur angelegt wird, das Material in die entsprechenden Objekte geladen wird, sodass diese die Karte im 3D Raum anzeigen.
 
-Die Zeilen 45ff erstellen nun das Gitter, in dem die Punkte ("am_fmt" oberer Teil) eingelesen werden und als Vector3 (Drei Punkte des Dreiecks in Koordinaten Struktur) danach  werden die Punkte als Vector2 (in Koordinaten Struktur eingelesen). 
+Die Zeilen 45ff erstellen nun das Gitter, in dem die Punkte und Dreiecke ("am_fmt") aus der ReadConfig geholt werden
 
 ### createFence()
 TODO
@@ -41,8 +41,25 @@ Auch werden hier die Listen der Eingänge, Ausgänge und Messpunkte gespeichert.
 Sobald das Projekt gestartet ist, Werden die beiden einlese Methoden gestartet.  
 ### Getter Methoden
 Verschiedene Methoden um die Datenstrukturen zu verteilen.
-### ReadConfigDat
-
+### ReadConfigDat()
+Aufgrund der besonderen Datenstruktur ist das Einlesen der Daten unweit komplizierter. So muss geprüft werden welche Zeile der Datei vorangeht und anhand dieser die Einstellungen getroffen werden.
+### ReadTriangulation()
+Aus der "am_fmt" werden die Punkte und die Dreiecke gelesen und in eine Liste geschrieben.  
+In der oberen Hälfte der am_fmt stehen die Dreiecke, dargestellt durch die eindeutige Nummer von Punkten und zwar immer zwei in einer Zeile.  
+In der unteren Hälfte befinden sich die normierten Koordinaten der Punkte. Der Erste Punkt ist dabei ganz oben, der letzte am Ende der Datei. Auch hier befinden sich wieder zwei Punkte in einer Zeile.
+## ReadMovement.cs
+Dieses Modul liest die Bewegungsdaten aus der "VRData.dat".
+### Awake()
+Beim Start des Projekts wird das einlesen gestartet.
+### ReadMovementDat()
+Hier wird aus der "VRData.dat" die Bewegungsdaten der Personen Zeile für Zeile eingelesen.  
+Da alle Personen für einen Zeitschritt untereinander stehen, kann sobald wieder die "Person 1" auftaucht, ein neuer Zeitschritt angelegt werden. Zu jeder Person werden die Koordinaten, die aktuelle Geschwindigkeit und die aktuelle Dichte gespeichert.
+## Structs
+Hier werden die verschiedene Datenstrukturen gespeichert und verwaltet.
+### Entrance
+### Exit
+### Point
+### Person.Position
 # Save and Load
 # SimulationsObjects
 # VRControll
