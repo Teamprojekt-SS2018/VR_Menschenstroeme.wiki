@@ -1,5 +1,5 @@
 # Erster Download des Projekts
-Um das Projekt einzurichten muss dieses GitHub Repository gecloned werden und in der aktuellesten Unity Version [2018.1.8] geöffnet werden.
+Um das Projekt einzurichten muss dieses GitHub Repository gecloned werden und in der Unity Version [2018.1.8] geöffnet werden.
 
 Das Projekt ist ausführbar sobald es in Unity geöffnet ist.
 
@@ -9,7 +9,7 @@ Alle eigenen Dateien und Designs müssen, damit sie vom Programm erkannt werden,
 # Karten und Aufbau der Karten
 In diesem Projekt liegt mindestens eine Karte bei. 
 Um eine eigene Karte zu laden muss eine "Config.Dat" und eine "Karte.am_fmt" vorhanden sein. Diese Karten werden normalerweise zur Verfügung gestellt und sollten nicht von Hand erstellt werden!
-Welche Karte verwendet wird, ist in Unity einzustellen.
+Welche Karte verwendet wird, muss man über die Konfigurationsdatei welche man im Manager setzen kann ausgewählt wird.
 
 Alle Namen und Dateien können in Unity eingestellt werden sodass die Benennung keine Rolle spielt.
 Es wird empohlen: z.B. für "P-Gebäude"
@@ -27,11 +27,11 @@ Wichtig in dieser Datei sind die Ein- bzw. Ausgänge, welche jeweils mit 2 Koord
 ## Karte.am_fmt
 Diese Datei stellt die Triangulation der Karte zur Verfügung. Auch hier gilt: Nicht von Hand erstellen sondern sich von Frau Dr. Axthelm generieren und zur Verfügung stellen lassen.
 In der Ersten Zeile ist die Anzahl an Punkten und die Anzahl an Dreiecken festgelegt.
-Aus dieser Datei erstellt das Projekt die darzustellende Karte
+Aus dieser Datei erstellt das Projekt die darzustellende Karte.
 
 ## VRData.dat
 Diese Datei stellt die Bewegungsdaten auf der Karte zur Verfügung. Auch hier gilt: Nicht von Hand erstellen sondern sich von Frau Dr. Axthelm generieren und zur Verfügung stellen lassen.
-Hier wird für alle Personen pro Zeitschritt die Aktuelle Position, die Geschwindgkeit und die Dichte an dieser Position angegeben. Aus dieser Datei erstellt das Projekt die Bewegungsdaten und bewegt die "Blobs" entsprechend.
+Hier wird für alle Personen pro Zeitschritt die Aktuelle Position, die Geschwindigkeit und die Dichte an dieser Position angegeben. Aus dieser Datei erstellt das Projekt die Bewegungsdaten und bewegt die "Blobs" entsprechend.
 
 # Erster Start
 Beim ersten Start des Projektes über Unity müsste der Bildschirm ungefähr so aussehen:
