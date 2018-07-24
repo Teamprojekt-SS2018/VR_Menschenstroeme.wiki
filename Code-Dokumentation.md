@@ -1,12 +1,27 @@
-# 03_Scripts
-## MeshCreator
-## Movement
-### Jobsystem
-### EntityJob
-## Parser
-### ReadConfig
-### ReadMovement
-## Save and Load
-## SimulationsObjects
-## VRControll
-# Design
+# MeshCreator
+ 
+## Creator.cs  
+Dieses Module erstellt aus der Triangulation der ".am_fmt"-Datei ein Gitter, auf dem sich bewegt werden kann.  
+So wird gewährleistet, dass jede Triangulation eingelesen werden kann und im 3D Raum dargestellt werden kann. 
+### Start()
+Die Start Methode holt sich aus der *ReadConfig* die nötigen Parameter und erstellt anhand dieser die nötigen Gitter (Z.23f).  
+Wenn zu dem Standard Gitter auch ein Teleport Gitter erstellt werden soll (Einstellbar im Unity Editor), wird die *Init* Methode der *TeleportAreaMeshcreator* erstellt.  
+### createFloorMesh()
+Hier wird das Gitter generiert in dem eine Leere *Mesh* Struktur angelegt wird, das Material in die entsprechenden Objekte geladen wird, sodass diese die Karte im 3D Raum anzeigen.
+
+Die Zeilen 45ff erstellen nun das Gitter, in dem die Punkte ("am_fmt" oberer Teil) eingelesen werden und als Vector3 (Drei Punkte des Dreiecks in Koordinaten Struktur) danach  werden die Punkte als Vector2 (in Koordinaten Struktur eingelesen). 
+
+### createFence()
+TODO
+
+### Dictionary
+
+## TeleportAreaMeshCreator
+Vorgefertigte Klasse um den Teleportier Bereich zu erstellen-
+# Movement
+## CreateBlobs.cs
+Dieses Modul erstellt die Figuren welche 
+# Parser
+# Save and Load
+# SimulationsObjects
+# VRControll
