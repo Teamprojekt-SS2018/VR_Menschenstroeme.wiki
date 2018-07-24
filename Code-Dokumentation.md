@@ -35,6 +35,14 @@ Wird gereade nicht pausiert, sorgt diese Methode für die Bewegung der Figuren. 
 ### SplitWhitespace()
 Methode welche benutzt wird um das besondere Format der Dateien zu Parsen und die Zeilen anhand der Leerstellen zu teilen.
 ## ReadConfig.cs
+Hier werden die Einstellungen aus der "Config.dat" und ".am_fmt" gelesen. 
+Auch werden hier die Listen der Eingänge, Ausgänge und Messpunkte gespeichert.   
+### Awake()
+Sobald das Projekt gestartet ist, Werden die beiden einlese Methoden gestartet.  
+### Getter Methoden
+Verschiedene Methoden um die Datenstrukturen zu verteilen.
+### ReadConfigDat
+
 # Save and Load
 # SimulationsObjects
 # VRControll
