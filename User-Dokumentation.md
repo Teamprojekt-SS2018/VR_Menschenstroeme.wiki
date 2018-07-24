@@ -1,5 +1,5 @@
 # Erster Download des Projekts
-Um das Projekt einzurichten muss dieses GitHub Repository gecloned werden und in der Unity Version [2018.1.8] geöffnet werden.
+Um das Projekt einzurichten muss dieses GitHub Repository gecloned werden und in der Unity Version [2018.1.8] geöffnet werden. Außerdem muss eine Kompatibilität mit .NET Framework 4.x gegeben sein.
 
 Das Projekt ist ausführbar sobald es in Unity geöffnet ist.
 
@@ -49,21 +49,25 @@ Im Regal werden die Verschiedenen vorgefertigten Gebäuden angezeigt und diese k
 Um nun das Projekt zu starten muss im Unity Editor die "Play" Taste betätigt werden. Das Projekt muss je nach dem welche Daten und wie Viele Personen geladen werden sollen eine Weile Laden. Daher bitte Geduld haben und nichts übereilig abbrechen.
 
 # Der Start
-Nach dem Betätigen der Play Taste und dem fertigstellen des Ladens findet sich die Person mit der VR Brille in einem Raum wieder. In diesem Raum befindet sich wie oben beschrieben nun ein Tisch mit der Karte und ein Regal. Fortbewegen kann sich der Spieler zu Fuß, sofern es der Raum erlaubt oder Per Teleport.
+Nach dem Betätigen der Play Taste und dem fertigstellen des Ladens findet sich die Person mit der VR Brille in einem Raum wieder. In diesem Raum befindet sich ein Tisch, auf der die Eingestellte Karte mit den darzustellenden "Personen" liegt, sowie ein Regal auf dem Mehrere Objekte liegen. Fortbewegen kann sich der Spieler zu Fuß, sofern es der Raum erlaubt oder Per Teleport.
 
 ## Teleportieren im Raum
 Um sich durch den VR Raum zu teleportieren, muss auf dem Controller das Trackpad gedrückt und gehalten werden und auf die gewünschte neue Position gezeigt werden.  
 Es erscheint ein Gestrichtelter Bogen von der Hand aus zum Bogen. Ein Kreis am Boden zeigt die neue Position an.  
 Sind diese Marker Grün kann sich teleportiert werden. Dazu einfach das TrackPad loslassen.  
 Sind die Marker jedoch Rot, kann sich nicht an diese Position teleportiert werden. Es muss eine neue Position ausgewählt werden.
+
 ## Erstellen einer Karte
-Um ein Gebäude auf der Karte zu Platzieren muss das ausgewählte Gebäude mit dem Controller genommen werden (zum Greifen den Hintern Knopf drücken), der "Halten" Knopf auf  muss dabei gedrückt bleiben. Mit dem zweiten Controller kann das Gebäude (ebenfalls mit dem hinteren Knopf) auf die gewünschte Größe Skaliert werden. Um das Gebäude nun auf der Karte zu platzieren muss der Halten Knopf losgelassen werden, sobald das Gebäude an der richtigen Position steht.
+Auf dem zuvor erwähnten Regal liegen Objekte die verwendet werden können um auf den Tisch gelegt zu werden und eine Karte mit ihnen zu dekorieren. Als Beispiel, um ein Gebäude auf der Karte zu platzieren muss das ausgewählte Gebäude mit dem Controller genommen werden (zum Greifen den Hintern Knopf drücken), der "Halten" Knopf muss dabei gedrückt bleiben. Mit dem zweiten Controller kann das Gebäude (ebenfalls mit dem hinteren Knopf) auf die gewünschte Größe Skaliert werden. Um das Gebäude nun auf der Karte zu platzieren muss der Halten Knopf losgelassen werden, sobald das Gebäude an der richtigen Position steht. 
+
 ### Speichern der Erstellten Karte
 Um die Karte mit den Platzierten Gebäuden zu Speichern, muss einfach die Speichern Schaltfläche gedrückt werden (hineingreifen und "Halten/Auswählen" drücken).
+
 ### Laden einer Erstellten Karte
 Um eine Erstellte Karte zu Laden muss diese wie oben beschrieben benannt werden und die Laden Schaltfläche gedrückt werden (hineingreifen und "Halten/Auswählen" drücken).
+
 ## Starten der Simulation
-Ist die Karte fertig aufgebaut und gespeichert, kann die Simulation gestartet werden. Hierzu muss auf dem Controller die "TODO: Taste benennen" gedrückt werden.
+Ist die Karte fertig aufgebaut und gespeichert, kann die Simulation gestartet werden. Hierzu muss auf dem Controller die Menütaste gedrückt werden.
 
 # Simulation
 Ist die Simulation gestartet wird der User in die Karte teleportiert. Auch hier kann er sich zu Fuß oder per Teleportation fortbewegen.  
