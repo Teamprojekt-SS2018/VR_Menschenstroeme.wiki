@@ -20,7 +20,10 @@ TODO
 Vorgefertigte Klasse um den Teleportier Bereich zu erstellen-
 # Movement
 ## CreateBlobs.cs
-Dieses Modul erstellt die Figuren welche 
+Dieses Modul erstellt die Figuren welche sich über die Karte bewegen.  
+Dazu wird jeder Figur die ReadConfig mit übergeben.  
+Aus der "VRDate.dat" werden die Koordinaten und relevanten Daten gelesen und pro Person gesetzt.  
+So wird für jede Person in der Datei die Koordinaten, die Form und die Größe übergeben-.  
 # Parser
 # Save and Load
 # SimulationsObjects
