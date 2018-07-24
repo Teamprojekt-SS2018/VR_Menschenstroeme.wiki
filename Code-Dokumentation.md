@@ -23,8 +23,18 @@ Vorgefertigte Klasse um den Teleportier Bereich zu erstellen-
 Dieses Modul erstellt die Figuren welche sich über die Karte bewegen.  
 Dazu wird jeder Figur die ReadConfig mit übergeben.  
 Aus der "VRDate.dat" werden die Koordinaten und relevanten Daten gelesen und pro Person gesetzt.  
-So wird für jede Person in der Datei die Koordinaten, die Form und die Größe übergeben-.  
+So wird für jede Person in der Datei die Koordinaten, die Form und die Größe übergeben.
+
+## MoveScript.cs
+Diese Klasse repräsentiert eine Figur.  
+In ihr wird eine Liste an Positionen, die Farben der hohen und niedrigen Dichte und die Zeit pro Zeitschritt festgelegt.  
+### FixedUpdate()
+Wird gereade nicht pausiert, sorgt diese Methode für die Bewegung der Figuren. Hier wird die Figur von der aktuellen Position an die nächste Position bewegt (Z.30).  
 # Parser
+## Helper.cs
+### SplitWhitespace()
+Methode welche benutzt wird um das besondere Format der Dateien zu Parsen und die Zeilen anhand der Leerstellen zu teilen.
+## ReadConfig.cs
 # Save and Load
 # SimulationsObjects
 # VRControll
