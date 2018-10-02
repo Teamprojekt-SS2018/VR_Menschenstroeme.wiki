@@ -122,7 +122,7 @@ spielen für dieses Projekt keine Rolle, werden aber für die Generierung der Be
 Wichtig in dieser Datei sind die Ein- bzw. Ausgänge, welche jeweils mit 2 Koordinaten festgelegt sind. Die Trackingpoints und Messstationen,
 welche auch noch in der Datei zu finden sind, spielen für dieses Projekt keine Rolle.  
 
-![ConfigMuenster.dat](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/conf.png)  
+![ConfigMuenster.dat](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/conf.PNG)  
 
 **Muensterplatz.am_fmt**  
 Diese Datei stellt die Triangulation der Simulation zur Verfügung. Auch hier ist das Format der Datei fest vorgeschrieben.
