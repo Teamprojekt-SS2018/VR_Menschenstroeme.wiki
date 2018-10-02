@@ -122,7 +122,7 @@ spielen für dieses Projekt keine Rolle, werden aber für die Generierung der Be
 Wichtig in dieser Datei sind die Ein- bzw. Ausgänge, welche jeweils mit 2 Koordinaten festgelegt sind. Die Trackingpoints und Messstationen,
 welche auch noch in der Datei zu finden sind, spielen für dieses Projekt keine Rolle.  
 
-![ConfigMuenster.dat](./Pictures/conf.png)  
+![ConfigMuenster.dat](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/conf.png)  
 
 **Muensterplatz.am_fmt**  
 Diese Datei stellt die Triangulation der Simulation zur Verfügung. Auch hier ist das Format der Datei fest vorgeschrieben.
@@ -131,17 +131,17 @@ In der Ersten Zeile ist die Anzahl an Punkten und die Anzahl an Dreiecken festge
 In den darauf folgenden Zeilen sind verschiedene Daten festgelegt.  
 Einmal die Punkte welche die Dreiecke bilden sowie die jeweiligen Koordinaten der Punkte.  
 
-![Muensterplatz.am_fmt](./Pictures/tri_1.png)  
+![Muensterplatz.am_fmt](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/tri_1.png)  
 
 Sowie die eigentlichen Koordinaten der Punkte die dabei zwischen 0 und 1 normiert sind.  
 
-![Muensterplatz2.am_fmt](./Pictures/tri_2.png)  
+![Muensterplatz2.am_fmt](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/tri_2.png)  
 
 **grid-duisburg02.msh**
 Als zweite Option einer Triangulation ist seit dem 25. Juli 2018 auch das Einlesen über eine *.msh* Datei verfügbar. Auch hier ist das Format der Datei fest vorgeschrieben.  
 Hier werden die Knoten (Nodes) und die Dreiecke (Elements) durch Markierzeilen beschrieben. Innerhalb der jeweiligen Markierer liegen die Knoten bzw. die Dreiecke. Das MeshFormat und das PhysicalNames spielen für dieses Projekt keine Rolle.  
 
-![Muensterplatz2.am_fmt](./Pictures/tri_3.png)  
+![Muensterplatz2.am_fmt](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/tri_3.png)  
 
 
 **VRData.dat**  
@@ -150,7 +150,7 @@ Hier wird für alle Personen pro Zeitschritt die Aktuelle Position, die Geschwin
 die Dichte an dieser Position angegeben.  
 Aus dieser Datei erstellt das Projekt die Bewegungsdaten und bewegt die "Personen" entsprechend.  
 
-![VRData.dat](./Pictures/move.png)  
+![VRData.dat](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/move.png)  
 
 ## Projektanforderung
 
@@ -257,9 +257,9 @@ VRData_P-Gebäude.dat
 Im Manager Gameobjekt können alle Einstellungen die es in diesem  
 Programm gibt eingestellt werden.  
 Das Manager Objekt befindet sich direkt in der Scene:  
-![ManagerScene](./Pictures/SceneSelect_Manager.png)  
+![ManagerScene](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/SceneSelect_Manager.png)  
 Im Inspector kann über die Folgende Schaltfläche alles eingestellt werden.    
-![Manager](./Pictures/Manager.png)  
+![Manager](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/Manager.png)  
 Im Nachfolgenden sind die einzelnen Felder Beschreibungen zu finden.  
 
 **Files**  
@@ -311,9 +311,9 @@ gespeicherten JSON Dateien ist 05_SaveData.
 Hier kann die Karte auf dem Tisch angepasst werden.  
 Sollte die Karte nicht korrekt auf dem Tisch liegen kann die Position und die Drehung der Karte angepasst werden.  
 Um die Karte zu drehen muss das Karten Objekt aufgerufen werden. Dies ist hier zu finden:  
-![ManagerScene](./Pictures/SceneSelect_Map.png)  
+![ManagerScene](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/SceneSelect_Map.png)  
 Hier kann nun unter der Transform Schaltfläche die Position und die Drehung angepasst werden.  
-![ManagerScene](./Pictures/map_transform.png)   
+![ManagerScene](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/map_transform.png)   
 Es wird empfohlen nur die X und Z Position als auch nur die X und Y Drehung anzupassen.  
 
 
@@ -330,7 +330,7 @@ Frodo kann wie alle anderen Objekte aufgenommen und auf die Map gesetzt werden. 
 Besonderheit an Frodo ist, dass er ca. 1,77m groß was als Vergleich zur Größe realer  
 Menschen bestimmt ist. Des weiteren dient die Position, an welcher Frodo steht, als Einstiegspunkt in die Simulation. Das heißt, das man beim Start an diese Position teleportiert wird.
 
-![Frodo](./Pictures/Frodo.png)
+![Frodo](https://github.com/Teamprojekt-SS2018/VR_Menschenstroeme/tree/master/Pictures/Frodo.png)
 
 
 ### Steuerung
